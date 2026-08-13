@@ -1,0 +1,6 @@
+{
+  "name": "Disaster Safety Guide",
+  "description": "An offline-first emergency guidance and disaster safety application for immediate access to guides, first-aid, emergency checklists, and safety plans.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

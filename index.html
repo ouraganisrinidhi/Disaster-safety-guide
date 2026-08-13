@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0" />
+    <meta name="theme-color" content="#dc2626" />
+    <meta name="description" content="Offline-First Emergency Disaster Safety Guide and First Aid Application" />
+    <link rel="manifest" href="/manifest.json" />
+    <link rel="apple-touch-icon" href="/icon-192.png" />
+    <title>Disaster Safety Guide | Offline Preparedness & First Aid</title>
+  </head>
+  <body class="bg-slate-900 text-slate-100 antialiased selection:bg-red-500 selection:text-white min-h-screen">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+    <script>
+      if ('serviceWorker' in navigator) {
+        window.addEventListener('load', () => {
+          navigator.serviceWorker.register('/service-worker.js')
+            .then((reg) => console.log('SW Registered:', reg.scope))
+            .catch((err) => console.warn('SW Register Failed:', err));
+        });
+      }
+    </script>
+  </body>
+</html>
+
